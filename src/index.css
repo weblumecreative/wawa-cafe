@@ -283,7 +283,7 @@
 /* ───────── Reusable "signature" utilities ───────── */
 @layer utilities {
   /* paper grain overlay: add class "grain" to any relative section */
-  .grain {
+  .grain:not(.fixed, .absolute, .sticky) {
     position: relative;
   }
   .grain::after {
