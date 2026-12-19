@@ -9,7 +9,7 @@ import Seo from "@/components/shared/Seo"
 export default function About() {
   return (
     <>
-    <Seo title="Our Story" description="Roasted slow, served warm. The story and the buna ceremony behind Mawa Coffee & Roaster." path="/about" />
+<Seo title="Our Story" description="Freshly made, always delicious. The story and the buna ceremony behind Wawa Coffee." path="/about" />
 
       <PageHeader
         eyebrow="Our story"

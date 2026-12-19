@@ -11,11 +11,8 @@ import Seo from "@/components/shared/Seo"
 export default function Home() {
   return (
     <>
-    <Seo
-  title="Coffee, Roastery & Kitchen in Addis Ababa"
-  description="Single-origin Ethiopian coffee, fresh bakes, pizza and burgers on Africa Avenue, Addis Ababa. Order ahead on WhatsApp."
-  path="/"
-/>
+    <Seo title="Coffee & Cakes in Bethel, Addis Ababa" description="Freshly made coffee and cakes on the 2nd floor of Fayma Mall, Bethel. Order ahead on WhatsApp." path="/" />
+
       {sections.hero && <Hero />}
       {sections.marquee && <Marquee />}
       {sections.story && <Story />}

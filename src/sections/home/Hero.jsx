@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { motion, useScroll, useTransform } from "framer-motion"
-import { ArrowRight, Star } from "lucide-react"
+import { ArrowRight, Heart } from "lucide-react"
 import Container from "@/components/shared/Container"
 import SmartImage from "@/components/shared/SmartImage"
 import OpenStatus from "@/components/shared/OpenStatus"
@@ -99,7 +99,7 @@ export default function Hero() {
           <motion.div style={{ y: imgY }} className="relative">
             <SmartImage
               src={hero.image}
-              alt="Coffee served at Mawa"
+              alt="Coffee served at Wawa"
               className="aspect-4/5 rounded-t-full rounded-b-[2rem] shadow-[0_40px_80px_-30px_rgba(42,24,16,0.5)]"
             />
             {/* orange arch outline */}
@@ -129,12 +129,12 @@ export default function Hero() {
             className="absolute right-2 bottom-10 z-10 flex items-center gap-3 rounded-2xl bg-cream px-4 py-3 shadow-xl sm:-right-6"
           >
             <span className="grid size-10 place-items-center rounded-full bg-caramel/25">
-              <Star className="size-5 fill-caramel text-caramel" />
-            </span>
-            <span className="leading-tight">
-              <span className="block font-display text-xl font-semibold">{brand.rating}</span>
-              <span className="text-xs text-muted-foreground">{brand.reviewCount} Google reviews</span>
-            </span>
+  <Heart className="size-5 fill-caramel text-caramel" />
+</span>
+<span className="leading-tight">
+  <span className="block font-display text-xl font-semibold">{brand.followersLabel}</span>
+  <span className="text-xs text-muted-foreground">followers on Instagram</span>
+</span>
           </motion.div>
         </motion.div>
       </Container>

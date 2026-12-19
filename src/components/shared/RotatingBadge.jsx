@@ -1,8 +1,7 @@
 import { Coffee } from "lucide-react"
 
 export default function RotatingBadge({
-  text = "ROASTED SLOW • SERVED WARM • BUNA • ",
-  className = "size-32",
+text = "FRESHLY MADE • ALWAYS DELICIOUS • ",  className = "size-32",
 }) {
   return (
     <div className={`relative ${className}`}>

@@ -12,7 +12,7 @@ export default function Gallery() {
         accent="inside."
         text="Warm light, green plants, and plates worth photographing."
       />
-      <Seo title="Gallery" description="A look inside Mawa: the space, the coffee and the food." path="/gallery" />
+<Seo title="Gallery" description="A look inside Wawa: the space, the coffee and the cakes." path="/gallery" />
 
       <GalleryGrid />
       <CtaBand

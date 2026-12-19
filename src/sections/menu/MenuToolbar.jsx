@@ -25,8 +25,7 @@ export default function MenuToolbar({
               setQuery(e.target.value)
               if (e.target.value) setCategory("all") // search looks everywhere
             }}
-            placeholder="Search coffee, pizza, ቡና…"
-            className="w-full rounded-full border border-sand bg-card py-3 pr-10 pl-11 text-sm outline-none transition-shadow focus:ring-2 focus:ring-mawa/40"
+placeholder="Search coffee, cake, ቡና…"            className="w-full rounded-full border border-sand bg-card py-3 pr-10 pl-11 text-sm outline-none transition-shadow focus:ring-2 focus:ring-mawa/40"
           />
           {query && (
             <button

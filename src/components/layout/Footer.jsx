@@ -101,7 +101,7 @@ export default function Footer() {
             marginBottom: "-0.12em",
           }}
         >
-          Mawa
+          {brand.shortName}
         </div>
       </Container>
 

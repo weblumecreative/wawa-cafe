@@ -1,26 +1,25 @@
 // ═══════════════════════════════════════════════════════════
-//  MAWA COFFEE & ROASTER: SITE CONFIG
+//  WAWA COFFEE: SITE CONFIG
 //  Edit this file to change text, menu, hours, images, links.
 //  Anything marked  TODO  is placeholder data until real data arrives.
 // ═══════════════════════════════════════════════════════════
 
-// Helper for stock photos (swap for real photos later: just put a
-// file in /public/images and use "/images/yourfile.jpg" instead)
+// Helper for stock photos (swap for real photos later: put a file in
+// /public/images and use "/images/yourfile.jpg" instead)
 const photo = (id, w = 900) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`
 
 // ─────────────── BRAND ───────────────
 export const brand = {
-  name: "Mawa Coffee & Roaster",
-  shortName: "Mawa",
-  nameAm: "ማዋ ኮፊ እና ሮስተር",
-  tagline: "Roasted slow. Served warm.",
-  taglineAm: "ቀስ ብሎ የተጠበሰ፣ በሙቀት የቀረበ",
+  name: "Wawa Coffee",
+  shortName: "Wawa",
+  nameAm: "ዋዋ ቡና", // TODO confirm spelling with the owner
+  tagline: "Freshly made, always delicious.",
+  taglineAm: "በየቀኑ የደስታ ጊዜ",
   description:
-    "A neighbourhood coffee roaster on Africa Avenue, Addis Ababa. Single-origin Ethiopian coffee, fresh bakes, and plates worth staying for.",
-  rating: 4.8, // from Google Maps
-  reviewCount: 34, // from Google Maps
-  priceRange: "ETB 1–500", // from Google Maps
+    "Your daily dose of happiness. Freshly made coffee and cakes on the 2nd floor of Fayma Mall, Bethel, Addis Ababa.",
+  followers: 7338, // Instagram, Dec 2026
+  followersLabel: "7.3K",
 }
 
 // ─────────────── SEO ───────────────
@@ -28,61 +27,65 @@ export const brand = {
 export const siteUrl = "https://YOUR-DOMAIN.com" // TODO
 
 export const seo = {
-  titleSuffix: "Mawa Coffee & Roaster",
+  titleSuffix: "Wawa Coffee",
   image: photo("photo-1495474472287-4d71bcdd2085", 1200), // TODO real 1200x630 image
 }
 
 // ─────────────── CONTACT & LOCATION ───────────────
 export const contact = {
-  address: "Africa Ave, Addis Ababa 1000",
+  address: "Fayma Mall, 2nd Floor, Bethel",
   city: "Addis Ababa, Ethiopia",
-  phone: "+251 9XX XXX XXX", // TODO real number
-  whatsapp: "251900000000", // TODO digits only, no +
-  email: "hello@mawacoffee.com", // TODO
+  phone: "+251 99 903 1314",
+  whatsapp: "251999031314", // TODO confirm this number has WhatsApp (digits only, no +)
+  email: "hello@wawacoffee.com", // TODO
   mapsLink:
-    "https://www.google.com/maps/search/?api=1&query=Mawa+Coffee+and+Roaster+Addis+Ababa",
+    "https://www.google.com/maps/search/?api=1&query=Fayma+Mall+Bethel+Addis+Ababa",
   mapsEmbed: "", // TODO paste the "Embed a map" src URL from Google Maps
 }
 
 export const socials = [
-  { name: "Instagram", url: "https://instagram.com/", handle: "@mawacoffee" }, // TODO
-  { name: "Facebook", url: "https://facebook.com/", handle: "Mawa Coffee" }, // TODO
-  { name: "TikTok", url: "https://tiktok.com/", handle: "@mawacoffee" }, // TODO
+  { name: "Instagram", url: "https://instagram.com/wawacoffee.et", handle: "@wawacoffee.et" },
+  { name: "Facebook", url: "https://facebook.com/", handle: "Wawa Coffee" }, // TODO real page link
 ]
 
 // ─────────────── OPENING HOURS ───────────────
-// Google Maps shows "Closes 8:30 PM". Opening time is a TODO.
-export const hours = [
-  { days: "Monday – Friday", time: "7:00 AM – 8:30 PM" }, // TODO confirm
-  { days: "Saturday", time: "7:00 AM – 8:30 PM" }, // TODO confirm
-  { days: "Sunday", time: "8:00 AM – 8:30 PM" }, // TODO confirm
-]
+// TODO CONFIRM. Instagram says "2:30 am - 3:30 pm", which looks like
+// Ethiopian time (= 8:30 AM - 9:30 PM). Keep hours / weeklyHours / schedule in sync.
+export const hours = [{ days: "Every day", time: "8:30 AM – 9:30 PM" }]
 
-// ─────────────── LIVE OPEN/CLOSED STATUS ───────────────
-// 24h format. Powers the "Open now" badge automatically.
 export const schedule = {
   timezone: "Africa/Addis_Ababa",
-  open: "07:00", // TODO confirm
-  close: "20:30", // from Google Maps
-  openLabel: "7:00 AM",
-  closeLabel: "8:30 PM",
+  open: "08:30", // TODO confirm
+  close: "21:30", // TODO confirm
+  openLabel: "8:30 AM",
+  closeLabel: "9:30 PM",
 }
+
+export const weeklyHours = [
+  { day: "Monday", time: "8:30 AM – 9:30 PM" },
+  { day: "Tuesday", time: "8:30 AM – 9:30 PM" },
+  { day: "Wednesday", time: "8:30 AM – 9:30 PM" },
+  { day: "Thursday", time: "8:30 AM – 9:30 PM" },
+  { day: "Friday", time: "8:30 AM – 9:30 PM" },
+  { day: "Saturday", time: "8:30 AM – 9:30 PM" },
+  { day: "Sunday", time: "8:30 AM – 9:30 PM" },
+]
 
 // ─────────────── MARQUEE (scrolling strip) ───────────────
 export const marqueeItems = [
-  "Single-origin coffee",
-  "Fresh bakes",
-  "Stone-baked pizza",
-  "Buna ceremony",
-  "Fresh juice",
-  "Burgers & more",
+  "Freshly made",
+  "Buna jebena",
+  "Cakes & sweets",
+  "Iced & cold",
+  "Always delicious",
+  "Your daily dose of happiness",
 ]
 
 // ─────────────── SERVICES ───────────────
 export const services = [
-  { icon: "Armchair", title: "Dine-in", text: "Settle in with a cup and stay a while." },
-  { icon: "ShoppingBag", title: "Takeaway", text: "Ready when you are, packed to travel." },
-  { icon: "Bike", title: "Delivery", text: "No-contact delivery, straight to your door." },
+  { icon: "Armchair", title: "Dine-in", text: "Settle in with a cup and a slice, and stay a while." },
+  { icon: "ShoppingBag", title: "Takeaway", text: "Grab your coffee and cake, packed to travel." },
+  { icon: "MessageCircle", title: "Order ahead", text: "Build your order on the site and send it on WhatsApp." }, // TODO add delivery if offered
 ]
 
 // ─────────────── NAVIGATION ───────────────
@@ -95,29 +98,31 @@ export const nav = [
 ]
 
 // ─────────────── HERO ───────────────
+// The LAST word of the title is shown in orange italic.
 export const hero = {
-  eyebrow: "Coffee · Roastery · Kitchen",
-  title: "Where every cup has a story.",
+  eyebrow: "Coffee · Cakes · Bethel",
+  title: "Your daily dose of happiness.",
   subtitle:
-    "Single-origin Ethiopian beans, roasted in small batches and served alongside food you'll actually crave.",
+    "Freshly made, always delicious. Coffee poured with care and cakes worth saving room for, on the 2nd floor of Fayma Mall.",
   primaryCta: { label: "Explore the menu", to: "/menu" },
   secondaryCta: { label: "Find us", to: "/contact" },
   image: photo("photo-1495474472287-4d71bcdd2085", 1200),
-  floatingImage: photo("photo-1509042239860-f550ce710b93", 600),
+  floatingImage: photo("photo-1578985545062-69928b1d9587", 600),
 }
 
 // ─────────────── STORY ───────────────
+// TODO replace with the real story (ask the owner)
 export const story = {
   eyebrow: "Our story",
-  title: "From the birthplace of coffee, to your table.",
+  title: "From a cup of buna to the last bite of cake.",
   body: [
-    "Ethiopia gave the world coffee. At Mawa, we honour that heritage with beans roasted fresh, poured with care, and shared the way coffee is meant to be: slowly, together.",
-    "Our kitchen turns out everything from hearty plates to fresh bakes, so a quick espresso can become a long lunch.",
+    "Ethiopia gave the world coffee. At Wawa, we honour that heritage with coffee that is freshly made, poured with care, and shared the way it is meant to be: slowly, together.",
+    "Beside every cup there is something sweet. Cakes, cookies and little bites, made to turn a quick coffee into a small celebration.",
   ],
   image: photo("photo-1554118811-1e0d58224f24", 1000),
-    stats: [
-    { value: 4.8, decimals: 1, suffix: "★", label: "Google rating" },
-    { value: 100, suffix: "%", label: "Ethiopian beans" }, // TODO confirm
+  stats: [
+    { value: 7.3, decimals: 1, suffix: "K", label: "Instagram followers" },
+    { value: 100, suffix: "%", label: "Freshly made" },
     { value: 3, label: "Ways to enjoy" },
   ],
 }
@@ -126,24 +131,23 @@ export const story = {
 // To ADD a product: copy one block, give it a new unique id.
 // To REMOVE: delete the block, or set  available: false
 // category must match an id in `categories` below.
+// TODO all prices are placeholders until the owner sends the real menu.
 export const categories = [
-  { id: "coffee", label: "Coffee", labelAm: "ቡና", icon: "Coffee" },
-  { id: "drinks", label: "Fresh & Cold", labelAm: "መጠጦች", icon: "GlassWater" },
-  { id: "breakfast", label: "Breakfast", labelAm: "ቁርስ", icon: "Egg" },
-  { id: "mains", label: "Mains", labelAm: "ዋና ምግብ", icon: "UtensilsCrossed" },
-  { id: "pizza-pasta", label: "Pizza & Pasta", labelAm: "ፒዛ እና ፓስታ", icon: "Pizza" },
-  { id: "bakes", label: "Bakes & Sweet", labelAm: "ጣፋጭ", icon: "Cake" },
+  { id: "coffee", label: "Hot Coffee", labelAm: "ትኩስ ቡና", icon: "Coffee" },
+  { id: "cold", label: "Cold Drinks", labelAm: "ቀዝቃዛ መጠጦች", icon: "CupSoda" },
+  { id: "cakes", label: "Cakes & Sweets", labelAm: "ኬክ", icon: "Cake" },
+  { id: "cookies", label: "Cookies & Bites", labelAm: "ጣፋጭ", icon: "Cookie" },
 ]
 
 export const menu = [
-  // ── COFFEE ──
+  // ── HOT COFFEE ──
   {
-    id: "buna-ceremony",
-    name: "Buna Ceremony Pot",
+    id: "buna-jebena",
+    name: "Buna Jebena",
     nameAm: "ቡና",
     category: "coffee",
     price: 120,
-    description: "Traditional Ethiopian jebena coffee, served with a tray of fresh snacks.",
+    description: "Traditional Ethiopian coffee from the clay jebena, poured slowly and served with incense.",
     image: photo("photo-1447933601403-0c6688de566e"),
     tags: ["signature"],
     featured: true,
@@ -151,7 +155,7 @@ export const menu = [
   },
   {
     id: "macchiato",
-    name: "Ethiopian Macchiato",
+    name: "Macchiato",
     nameAm: "ማኪያቶ",
     category: "coffee",
     price: 70,
@@ -159,6 +163,28 @@ export const menu = [
     image: photo("photo-1485808191679-5f86510681a2"),
     tags: ["bestseller"],
     featured: true,
+    available: true,
+  },
+  {
+    id: "espresso",
+    name: "Espresso",
+    category: "coffee",
+    price: 50,
+    description: "Short, strong and rich, with a golden crema.",
+    image: photo("photo-1510707577719-ae7c14805e3a"),
+    tags: [],
+    featured: false,
+    available: true,
+  },
+  {
+    id: "cappuccino",
+    name: "Cappuccino",
+    category: "coffee",
+    price: 85,
+    description: "Equal parts espresso, steamed milk and thick velvety foam.",
+    image: photo("photo-1572442388796-11668a67e53d"),
+    tags: [],
+    featured: false,
     available: true,
   },
   {
@@ -173,123 +199,118 @@ export const menu = [
     available: true,
   },
   {
-    id: "iced-coffee",
-    name: "Cold Brew",
+    id: "mocha",
+    name: "Mocha",
     category: "coffee",
+    price: 105,
+    description: "Espresso and steamed milk melted together with rich chocolate.",
+    image: photo("photo-1578314675249-a6910f80cc4e"),
+    tags: [],
+    featured: false,
+    available: true,
+  },
+
+  // ── COLD DRINKS ──
+  {
+    id: "iced-latte",
+    name: "Iced Latte",
+    category: "cold",
     price: 110,
-    description: "Steeped for 16 hours. Smooth, low-acid, ice cold.",
+    description: "Chilled espresso and milk over ice. Light, creamy and refreshing.",
+    image: photo("photo-1461023058943-07fcbe16d735"),
+    tags: ["cold"],
+    featured: true,
+    available: true,
+  },
+  {
+    id: "cold-brew",
+    name: "Cold Brew",
+    category: "cold",
+    price: 110,
+    description: "Steeped slowly for a smooth, low-acid, ice cold cup.",
     image: photo("photo-1517701550927-30cf4ba1dba5"),
     tags: ["cold"],
     featured: false,
     available: true,
   },
-
-  // ── FRESH & COLD ──
   {
-    id: "orange-juice",
-    name: "Fresh Orange Juice",
-    category: "drinks",
-    price: 90,
-    description: "Squeezed to order. Bright, sweet and served in our signature cup.",
-    image: photo("photo-1600271886742-f049cd451bba"),
-    tags: ["fresh"],
-    featured: true,
-    available: true,
-  },
-  {
-    id: "spris",
-    name: "Spris Juice",
-    nameAm: "ስፕሪስ",
-    category: "drinks",
-    price: 100,
-    description: "Layered seasonal fruit juices, an Addis classic.",
-    image: photo("photo-1622597467836-f3285f2131b8"),
-    tags: ["local favourite"],
+    id: "iced-mocha",
+    name: "Iced Mocha",
+    category: "cold",
+    price: 125,
+    description: "Chocolate, espresso and milk over ice, finished with cream.",
+    image: photo("photo-1572286258217-40142c1c6a70"),
+    tags: [],
     featured: false,
     available: true,
   },
 
-  // ── BREAKFAST ──
+  // ── CAKES & SWEETS ──
   {
-    id: "firfir",
-    name: "Firfir",
-    nameAm: "ፍርፍር",
-    category: "breakfast",
-    price: 180,
-    description: "Shredded injera tossed in spiced berbere sauce, with a side of yoghurt.",
-    image: photo("photo-1565299624946-b28f40a0ae38"),
-    tags: ["local favourite"],
-    featured: false,
-    available: true,
-  },
-  {
-    id: "croissant",
-    name: "Butter Croissant",
-    category: "breakfast",
-    price: 85,
-    description: "Flaky, golden and baked fresh each morning.",
-    image: photo("photo-1555507036-ab1f4038808a"),
-    tags: ["fresh"],
-    featured: false,
-    available: true,
-  },
-
-  // ── MAINS ──
-  {
-    id: "burger",
-    name: "Mawa Burger",
-    category: "mains",
-    price: 320,
-    description: "Juicy beef patty, melted cheese and house sauce, with crispy fries.",
-    image: photo("photo-1568901346375-23c9450c58cd"),
+    id: "choc-cake",
+    name: "Chocolate Cake",
+    nameAm: "ኬክ",
+    category: "cakes",
+    price: 150,
+    description: "Rich, moist chocolate layers. Made for pairing with an espresso.",
+    image: photo("photo-1578985545062-69928b1d9587"),
     tags: ["bestseller"],
     featured: true,
     available: true,
   },
   {
-    id: "club-sandwich",
-    name: "Club Sandwich",
-    category: "mains",
-    price: 260,
-    description: "Toasted triple-decker with chicken, egg and fresh greens.",
-    image: photo("photo-1528735602780-2552fd46c7af"),
+    id: "red-velvet",
+    name: "Red Velvet",
+    category: "cakes",
+    price: 170,
+    description: "Soft crimson sponge with silky cream cheese frosting.",
+    image: photo("photo-1586985289688-ca3cf47d3e6e"),
     tags: [],
     featured: false,
     available: true,
   },
-
-  // ── PIZZA & PASTA ──
   {
-    id: "pizza",
-    name: "Mawa Special Pizza",
-    category: "pizza-pasta",
-    price: 380,
-    description: "Stone-baked with mixed toppings, one pizza, four flavours.",
-    image: photo("photo-1513104890138-7c749659a591"),
-    tags: ["share"],
+    id: "cheesecake",
+    name: "Cheesecake",
+    category: "cakes",
+    price: 180,
+    description: "Creamy and smooth on a buttery biscuit base.",
+    image: photo("photo-1565958011703-44f9829ba187"),
+    tags: [],
     featured: true,
     available: true,
   },
   {
-    id: "pasta",
-    name: "Spiced Beef Pasta",
-    category: "pizza-pasta",
-    price: 290,
-    description: "Al dente noodles with slow-cooked spiced beef and fresh herbs.",
-    image: photo("photo-1621996346565-e3dbc646d9a9"),
+    id: "tiramisu",
+    name: "Tiramisu",
+    category: "cakes",
+    price: 190,
+    description: "Coffee-soaked layers with mascarpone and a dusting of cocoa.",
+    image: photo("photo-1571115177098-24ec42ed204d"),
     tags: [],
     featured: false,
     available: true,
   },
 
-  // ── BAKES & SWEET ──
+  // ── COOKIES & BITES ──
   {
-    id: "cake",
-    name: "Chocolate Cake Slice",
-    category: "bakes",
-    price: 140,
-    description: "Rich, moist and made for pairing with an espresso.",
-    image: photo("photo-1578985545062-69928b1d9587"),
+    id: "choc-chip-cookie",
+    name: "Chocolate Chip Cookie",
+    category: "cookies",
+    price: 60,
+    description: "Golden edges, a soft centre and plenty of chocolate.",
+    image: photo("photo-1499636136210-6f4ee915583e"),
+    tags: ["fresh"],
+    featured: false,
+    available: true,
+  },
+  {
+    id: "brownie",
+    name: "Fudgy Brownie",
+    category: "cookies",
+    price: 90,
+    description: "Dense, dark and fudgy. The perfect partner for a macchiato.",
+    image: photo("photo-1606313564200-e75d5e30476c"),
     tags: [],
     featured: false,
     available: true,
@@ -297,15 +318,16 @@ export const menu = [
 ]
 
 // ─────────────── REVIEWS ───────────────
-// TODO replace with real reviews (ask the owner's permission)
+// Hidden by default (sections.reviews = false). TODO add real reviews
+// with the owner's permission, then turn the section on.
 export const reviews = [
-  { name: "Selam T.", text: "The macchiato is perfect and the atmosphere is so calm. My go-to work spot.", rating: 5 },
-  { name: "Daniel M.", text: "Great food, not just coffee! The pizza and burger are both excellent.", rating: 5 },
-  { name: "Hana A.", text: "Beautiful space, friendly staff and the fresh juice is the best in Bole.", rating: 5 },
+  { name: "Customer name", text: "Add a real review here.", rating: 5 },
+  { name: "Customer name", text: "Add a real review here.", rating: 5 },
+  { name: "Customer name", text: "Add a real review here.", rating: 5 },
 ]
 
 // ─────────────── GALLERY ───────────────
-// shape: "tall" | "square" | "wide"   tag: "space" | "coffee" | "food"
+// shape: "tall" | "square" | "wide"   tag: "space" | "coffee" | "cakes"
 // To use your own photos: src: "/images/my-photo.jpg", full: "/images/my-photo.jpg"
 const g = (id, caption, tag, shape) => ({
   src: photo(id, 700),
@@ -319,83 +341,37 @@ export const galleryTags = [
   { id: "all", label: "All" },
   { id: "space", label: "The space" },
   { id: "coffee", label: "Coffee" },
-  { id: "food", label: "Food" },
+  { id: "cakes", label: "Cakes" },
 ]
 
 export const gallery = [
-  g("photo-1554118811-1e0d58224f24", "Warm light, green corners", "space", "tall"),
-  g("photo-1495474472287-4d71bcdd2085", "Morning pour", "coffee", "square"),
-  g("photo-1513104890138-7c749659a591", "One pizza, four flavours", "food", "wide"),
+  g("photo-1554118811-1e0d58224f24", "Warm light, quiet corners", "space", "tall"),
+  g("photo-1495474472287-4d71bcdd2085", "The morning pour", "coffee", "square"),
+  g("photo-1578985545062-69928b1d9587", "Chocolate, layer by layer", "cakes", "wide"),
   g("photo-1447933601403-0c6688de566e", "Buna, the slow way", "coffee", "tall"),
-  g("photo-1568901346375-23c9450c58cd", "The Mawa burger", "food", "square"),
-  g("photo-1501339847302-ac426a4a7cbb", "A table by the window", "space", "wide"),
-  g("photo-1578985545062-69928b1d9587", "Something sweet", "food", "tall"),
-  g("photo-1509042239860-f550ce710b93", "Latte art, always", "coffee", "square"),
-  g("photo-1621996346565-e3dbc646d9a9", "Spiced beef pasta", "food", "wide"),
+  g("photo-1565958011703-44f9829ba187", "Something sweet", "cakes", "square"),
+  g("photo-1501339847302-ac426a4a7cbb", "A table for two", "space", "wide"),
+  g("photo-1509042239860-f550ce710b93", "Latte art, always", "coffee", "tall"),
+  g("photo-1571115177098-24ec42ed204d", "Cake o'clock", "cakes", "square"),
+  g("photo-1485808191679-5f86510681a2", "The perfect macchiato", "coffee", "wide"),
 ]
-
-// ─────────────── FEATURE FLAGS ───────────────
-// Turn homepage sections on/off without touching any code.
-export const sections = {
-  hero: true,
-  marquee: true,
-  story: true,
-  featuredMenu: true,
-  services: true,
-  reviews: true,
-  location: true,
-}
-
-// ─────────────── HELPERS ───────────────
-export const getAvailableMenu = () => menu.filter((i) => i.available)
-export const getFeatured = () => menu.filter((i) => i.available && i.featured)
-export const getByCategory = (id) =>
-  menu.filter((i) => i.available && i.category === id)
-export const formatPrice = (n) => `${n} ETB`
-
-// One-tap WhatsApp order message for a menu item
-export const orderLink = (item) =>
-  `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
-    `Hi Mawa! I'd like to order: ${item.name} (${item.price} ETB)`
-  )}`
-
-  // ─────────────── TIME-OF-DAY SUGGESTIONS (Menu page) ───────────────
-// "suggest" must match a category id. Hours are 24h, Addis Ababa time.
-export const dayParts = [
-  { from: 5, to: 11, icon: "Sunrise", label: "Good morning", text: "Start with", suggest: "breakfast" },
-  { from: 11, to: 16, icon: "Sun", label: "Lunch time", text: "Something hearty from", suggest: "mains" },
-  { from: 16, to: 21, icon: "Sunset", label: "Golden hour", text: "Coffee and something sweet from", suggest: "bakes" },
-]
-export const dayPartFallback = {
-  icon: "Moon", label: "Evening", text: "Wind down with", suggest: "coffee",
-}
-
-// ─────────────── BASKET → WHATSAPP ───────────────
-export const cartLink = (lines) => {
-  const total = lines.reduce((s, l) => s + l.item.price * l.qty, 0)
-  const body = lines
-    .map((l) => `• ${l.qty}× ${l.item.name} (${l.item.price * l.qty} ETB)`)
-    .join("\n")
-  const msg = `Hi Mawa! I'd like to order:\n${body}\n\nTotal: ${total} ETB`
-  return `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(msg)}`
-}
 
 // ─────────────── ABOUT PAGE ───────────────
 export const manifesto =
-  "We believe a good cup of coffee is never in a hurry. It is roasted with patience, poured with care, and shared with people you like. That is the whole idea."
+  "We believe a good day starts with a good cup. Freshly made, always delicious, and shared with people you like. That is our daily dose of happiness."
 
 export const values = [
-  { icon: "Sprout", title: "Roasted fresh", text: "Small batches, so every cup tastes like the day it was roasted." },
-  { icon: "Flame", title: "Made with care", text: "From the first pour to the last crumb, nothing leaves the kitchen rushed." },
-  { icon: "Users", title: "Made for sharing", text: "Big tables, long chats, and plates meant for the middle." },
+  { icon: "Sprout", title: "Freshly made", text: "Coffee and cakes prepared fresh, so everything tastes the way it should." },
+  { icon: "Flame", title: "Made with care", text: "From the first pour to the last crumb, nothing leaves the counter rushed." },
+  { icon: "Users", title: "Sweet moments", text: "A cup, a slice and good company. That is all it takes." },
 ]
 
 // TODO replace with the cafe's real history (ask the owner)
 export const timeline = [
   { year: "The idea", title: "A love for buna", text: "It started with one belief: Ethiopian coffee deserves a modern, welcoming home." },
-  { year: "The roastery", title: "Roasting in small batches", text: "We began roasting our own beans so we could control every step, from green bean to cup." },
-  { year: "The kitchen", title: "Food joins the table", text: "Pizza, burgers, pasta and fresh bakes arrived, because coffee deserves company." },
-  { year: "Today", title: "A neighbourhood favourite", text: "Rated 4.8 on Google by guests who keep coming back to Africa Avenue." },
+  { year: "The first cup", title: "Opening the doors", text: "We opened on the 2nd floor of Fayma Mall with a small menu and a big welcome." },
+  { year: "The sweet side", title: "Cakes join the counter", text: "Cakes, cookies and bites arrived, because coffee deserves company." },
+  { year: "Today", title: "A growing family", text: "Over 7,000 people follow our daily moments on Instagram, and every one of them is welcome." },
 ]
 
 export const bunaSteps = [
@@ -407,29 +383,64 @@ export const bunaSteps = [
 ]
 
 // ─────────────── CONTACT PAGE ───────────────
-// Add `day` names exactly as written. Today is highlighted automatically.
-export const weeklyHours = [
-  { day: "Monday", time: "7:00 AM – 8:30 PM" }, // TODO confirm
-  { day: "Tuesday", time: "7:00 AM – 8:30 PM" },
-  { day: "Wednesday", time: "7:00 AM – 8:30 PM" },
-  { day: "Thursday", time: "7:00 AM – 8:30 PM" },
-  { day: "Friday", time: "7:00 AM – 8:30 PM" },
-  { day: "Saturday", time: "7:00 AM – 8:30 PM" },
-  { day: "Sunday", time: "8:00 AM – 8:30 PM" },
-]
-
-export const contactTopics = ["Order", "Reservation", "Catering", "Feedback"]
+export const contactTopics = ["Order", "Reservation", "Cakes", "Feedback"]
 
 export const faqs = [
-  { q: "Do you take reservations?", a: "Yes. Send us a message with the topic 'Reservation', your date, time and group size, and we'll confirm on WhatsApp." }, // TODO confirm
-  { q: "Do you deliver?", a: "Yes, we offer no-contact delivery. Add items to your order on the menu page and send it to us on WhatsApp." },
+  { q: "Where are you located?", a: "We're on the 2nd floor of Fayma Mall in Bethel, Addis Ababa. Tap 'Get directions' for the map." },
   { q: "Can I order ahead for takeaway?", a: "Absolutely. Build your order on the menu page, send it on WhatsApp, and we'll have it ready when you arrive." },
-  { q: "Do you sell coffee beans?", a: "Ask us in store or on WhatsApp. Availability depends on the current roast." }, // TODO confirm
-  { q: "Is there parking nearby?", a: "There is street parking around Africa Avenue." }, // TODO confirm
+  { q: "Do you take reservations?", a: "Send us a message with the topic 'Reservation', your date, time and group size, and we'll confirm on WhatsApp." }, // TODO confirm
+  { q: "Can I order a whole cake?", a: "Ask us on WhatsApp with the topic 'Cakes' and tell us the date and size you need." }, // TODO confirm
+  { q: "Do you deliver?", a: "Message us on WhatsApp and we'll let you know what's possible for your area." }, // TODO confirm
 ]
 
-// Builds the WhatsApp link used by the contact form
+// ─────────────── TIME-OF-DAY SUGGESTIONS (Menu page) ───────────────
+// "suggest" must match a category id. Hours are 24h, Addis Ababa time.
+export const dayParts = [
+  { from: 5, to: 11, icon: "Sunrise", label: "Good morning", text: "Start with", suggest: "coffee" },
+  { from: 11, to: 16, icon: "Sun", label: "Afternoon", text: "Cool down with", suggest: "cold" },
+  { from: 16, to: 21, icon: "Sunset", label: "Golden hour", text: "Something sweet from", suggest: "cakes" },
+]
+export const dayPartFallback = {
+  icon: "Moon", label: "Evening", text: "Wind down with", suggest: "coffee",
+}
+
+// ─────────────── FEATURE FLAGS ───────────────
+// Turn homepage sections on/off without touching any code.
+export const sections = {
+  hero: true,
+  marquee: true,
+  story: true,
+  featuredMenu: true,
+  services: true,
+  reviews: false, // turn on after adding real reviews
+  location: true,
+}
+
+// ─────────────── HELPERS ───────────────
+export const getAvailableMenu = () => menu.filter((i) => i.available)
+export const getFeatured = () => menu.filter((i) => i.available && i.featured)
+export const getByCategory = (id) =>
+  menu.filter((i) => i.available && i.category === id)
+export const formatPrice = (n) => `${n} ETB`
+
+// One-tap WhatsApp order message for a single item
+export const orderLink = (item) =>
+  `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
+    `Hi ${brand.shortName}! I'd like to order: ${item.name} (${item.price} ETB)`
+  )}`
+
+// Basket → WhatsApp
+export const cartLink = (lines) => {
+  const total = lines.reduce((s, l) => s + l.item.price * l.qty, 0)
+  const body = lines
+    .map((l) => `• ${l.qty}× ${l.item.name} (${l.item.price * l.qty} ETB)`)
+    .join("\n")
+  const msg = `Hi ${brand.shortName}! I'd like to order:\n${body}\n\nTotal: ${total} ETB`
+  return `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(msg)}`
+}
+
+// Contact form → WhatsApp
 export const contactLink = ({ name, topic, message }) =>
   `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(
-    `Hi Mawa! 👋\nTopic: ${topic}\nName: ${name}\n\n${message}`
+    `Hi ${brand.shortName}! 👋\nTopic: ${topic}\nName: ${name}\n\n${message}`
   )}`

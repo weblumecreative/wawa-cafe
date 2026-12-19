@@ -41,14 +41,12 @@ export default function Menu() {
 
   return (
     <>
-    <Seo title="Menu" description="Coffee, fresh juice, breakfast, burgers, pizza, pasta and bakes. Build your order and send it on WhatsApp." path="/menu" />
-
+<Seo title="Menu" description="Hot coffee, cold drinks, cakes and cookies. Build your order and send it on WhatsApp." path="/menu" />
       <PageHeader
         eyebrow="Eat & drink"
         title="The"
         accent="menu."
-        text="From a buna ceremony to a stone-baked pizza. Tap anything to see more, add it to your order, and we'll take it from there."
-      />
+text="From a buna jebena to a slice of chocolate cake. Tap anything to see more, add it to your order, and we'll take it from there."      />
 
       <Container className="pt-8 pb-12">
         <div className="mb-6">

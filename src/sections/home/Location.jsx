@@ -13,8 +13,7 @@ export default function Location() {
           eyebrow="Visit us"
           title={
             <>
-              Find us on <em className="text-mawa">Africa Avenue.</em>
-            </>
+Find us at <em className="text-mawa">Fayma Mall.</em>            </>
           }
         />
 

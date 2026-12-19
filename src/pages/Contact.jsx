@@ -13,13 +13,11 @@ import Seo from "@/components/shared/Seo"
 export default function Contact() {
   return (
     <>
-    <Seo title="Visit & Contact" description="Find us on Africa Avenue, Addis Ababa. Opening hours, map, WhatsApp and reservations." path="/contact" />
-      <PageHeader
+<Seo title="Visit & Contact" description="Find us at Fayma Mall, Bethel, Addis Ababa. Hours, map, WhatsApp and reservations." path="/contact" />      <PageHeader
         eyebrow="Visit us"
         title="Come say"
         accent="selam."
-        text="Find us on Africa Avenue. The kettle is always on."
-      />
+text="Find us on the 2nd floor of Fayma Mall, Bethel. The kettle is always on."      />
 
       <ContactCards />
 

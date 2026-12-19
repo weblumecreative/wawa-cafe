@@ -25,7 +25,7 @@ function Body({ item, onClose, onSelect }) {
   const [qty, setQty] = useState(1)
 
   // Pairing suggestion: coffee → sweet bake, anything else → coffee
-  const pairCat = item.category === "coffee" ? "bakes" : "coffee"
+  const pairCat = item.category === "coffee" ? "cakes" : "coffee"
   const pairs = getByCategory(pairCat).slice(0, 3)
 
   const handleAdd = () => {
